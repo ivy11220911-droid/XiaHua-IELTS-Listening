@@ -28,7 +28,7 @@
 | 方式 | 适合谁 | 怎么做 |
 |---|---|---|
 | **A. 直接下载本仓库（推荐，永远最新）** | 全新安装 / 换电脑重装 | 本页绿色 `Code` → `Download ZIP`，解压即得**最新 232 套完整题库**（其中 54/67/68/83/100 五套的高清音频见 v1.4 补丁） |
-| **B. 增量补丁** | 软件已装好，只想补新题 | 到 [Releases](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/latest) 下 `xiahua-listening-update-232.zip`（约 85MB）<br>若还想把 5 套低码率音频换成高清版，再加 `xiahua-listening-audio-upgrade-232.zip`（约 44MB） |
+| **B. 增量补丁** | 软件已装好，只想补新题 | [v1.3 Release](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/tag/v1.3) → `xiahua-listening-update-232.zip`（约 85MB）<br>若还想把 5 套低码率音频换成高清版，再下 [v1.4 Release](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/tag/v1.4) → `xiahua-listening-audio-upgrade-232.zip`（约 44MB） |
 
 > 💡 为什么分成两块：程序本体（`tools/` 运行时）单个文件 400MB～1.4GB，超过 GitHub 100MB 限制无法入库；而题库每月更新，放在仓库里下载才是最新的。**两个都拿到、解压到同一个文件夹，就能用。**
 > 增量补丁**三系统通用**——三个系统的题库目录名完全一致（`IELTS Listening 虾滑`），解压合并即可。
@@ -80,7 +80,7 @@ A：请先完整解压再打开，**不要**在压缩包里直接双击运行。
 A：仓库里有**最新题库**，但没有程序本体（`tools/` 运行时），所以还要到 Release 下载你自己系统的 `part1-app.zip`，两者解压到同一文件夹即可。
 
 **Q：只是想补新题，要重新下整个题库吗？**
-A：不用。下 [Releases](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/latest) 里的增量补丁（约 85MB），解压后与软件目录**合并**，新题就进去了，旧题和做题记录都保留。
+A：不用。下 [v1.3 Release](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/tag/v1.3) 里的增量补丁（约 85MB），解压后与软件目录**合并**，新题就进去了，旧题和做题记录都保留。
 
 **Q：有几套音频听着有点闷 / 音质偏糊？**
 A：那是早期版本的低码率音频。下载 v1.4 的 `xiahua-listening-audio-upgrade-232.zip`（约 44MB），解压合并即可把 54 / 67 / 68 / 83 / 100 这五套换成 192kbps 高清版。
