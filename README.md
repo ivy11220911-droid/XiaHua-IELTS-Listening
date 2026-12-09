@@ -144,7 +144,7 @@ A：**完全一样，都是 232 套**，题目内容逐套一致。做题记录�
 
 | 日期 | 题库套数 | 更新内容 |
 |------|---------|----------|
-| 2026-12-09 | **232 套** | 新增 10 套真题：**148 P1 Sunshine Activity Holidays**（P1/高频）、**149 P4 Chain Stores in the UK**（P4/高频）、**150 P1 Australian Overseas Relocation Agency**（P1/高频）、**151 P3 University Open Day**（P3/次高频）、**152 P1 Bakewell Travel**（P1/次高频）、**153 P4 Laughter**（P4/高频）、**154 P2 Island View Estate**（P2/次高频）、**155 P4 Maori Arts and Design**（P4/高频）、**156 P2 Bike Purchase**（P2/高频）、**157 P4 History of Paint**（P4/高频）。**222 → 232 套**（P1 45 / P2 58 / P3 54 / P4 75），原有题目一套未删。安装包同步更新为 v2026.12。 |
+| 2026-12-09 | **232 套** | 新增 10 套真题：**148 P1 Sunshine Activity Holidays**（P1/高频）、**149 P4 Chain Stores in the UK**（P4/高频）、**150 P1 Australian Overseas Relocation Agency**（P1/高频）、**151 P3 University Open Day**（P3/次高频）、**152 P1 Bakewell Travel**（P1/次高频）、**153 P4 Laughter**（P4/高频）、**154 P2 Island View Estate**（P2/次高频）、**155 P4 Maori Arts and Design**（P4/高频）、**156 P2 Bike Purchase**（P2/高频）、**157 P4 History of Paint**（P4/高频）。**222 → 232 套**（P1 45 / P2 58 / P3 54 / P4 75），原有题目一套未删。增量补丁同步发布为 v1.3。 |
 | 2026-11-17 | 222 套 | 新增 3 套真题：**145 P1 Request for Commercial Lease**（P1/非高频）、**146 P3 Career Mentoring Programme**（P3/次高频）、**147 P3 Survey on Music Students**（P3/高频）。题库 **219 → 222 套**，原有题目一套未删。安装包同步更新为 v1.2。 |
 | 2026-10-30 | 219 套 | 题库去重，同一题不再出现在多个频率档；三系统题量统一为 219 套。 |
 
