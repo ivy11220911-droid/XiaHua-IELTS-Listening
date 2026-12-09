@@ -2,7 +2,7 @@
 
 雅思听力在线练习题库，含 **P1-P4 四个 Part、232 套题目**（高频 / 次高频 / 非高频分级），每套包含音频 + 交互式 HTML 题目 + PDF 原文。支持 **Windows** 和 **macOS（M 芯片 / Intel 芯片）**。
 
-> 📌 **当前题库：232 套**（P1 45 / P2 58 / P3 54 / P4 75）｜最近更新：**2026-12-09**（新增 148–157 共 10 套）
+> 📌 **当前题库：232 套**（P1 45 / P2 58 / P3 54 / P4 75）｜最近更新：**2026-12-09**（新增 148–157 共 10 套 · 54/67/68/83/100 五套音频升级为 192kbps 高清版）
 
 > ⚠️ **重要提示**
 > 本仓库只存放**题库数据**，**不包含程序本体**（Electron 运行时，单文件超 GitHub 100MB 限制无法入库）。
@@ -28,7 +28,7 @@
 | 方式 | 适合谁 | 怎么做 |
 |---|---|---|
 | **A. 直接下载本仓库（推荐，永远最新）** | 全新安装 / 换电脑重装 | 本页绿色 `Code` → `Download ZIP`，解压即得**最新 232 套完整题库** |
-| **B. 增量补丁** | 软件已装好，只想补新题 | 到 [Releases](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/latest) 下 `xiahua-listening-update-232.zip`（约 85MB），解压后与软件目录合并 |
+| **B. 增量补丁** | 软件已装好，只想补新题 | 到 [Releases](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/latest) 下 `xiahua-listening-update-232.zip`（约 85MB）<br>若还想把 5 套低码率音频换成高清版，再加 `xiahua-listening-audio-upgrade-232.zip`（约 44MB） |
 
 > 💡 为什么分成两块：程序本体（`tools/` 运行时）单个文件 400MB～1.4GB，超过 GitHub 100MB 限制无法入库；而题库每月更新，放在仓库里下载才是最新的。**两个都拿到、解压到同一个文件夹，就能用。**
 > 增量补丁**三系统通用**——三个系统的题库目录名完全一致（`IELTS Listening 虾滑`），解压合并即可。
@@ -81,6 +81,9 @@ A：仓库里有**最新题库**，但没有程序本体（`tools/` 运行时）
 
 **Q：只是想补新题，要重新下整个题库吗？**
 A：不用。下 [Releases](https://github.com/ivy11220911-droid/XiaHua-IELTS-Listening/releases/latest) 里的增量补丁（约 85MB），解压后与软件目录**合并**，新题就进去了，旧题和做题记录都保留。
+
+**Q：有几套音频听着有点闷 / 音质偏糊？**
+A：那是早期版本的低码率音频。下载 v1.4 的 `xiahua-listening-audio-upgrade-232.zip`（约 44MB），解压合并即可把 54 / 67 / 68 / 83 / 100 这五套换成 192kbps 高清版。
 
 **Q：三个系统的题目数量一样吗？**
 A：**完全一样，都是 232 套**，题目内容逐套一致。做题记录与系统无关，换系统不影响使用。
@@ -144,6 +147,7 @@ A：**完全一样，都是 232 套**，题目内容逐套一致。做题记录�
 
 | 日期 | 题库套数 | 更新内容 |
 |------|---------|----------|
+| 2026-12-09 | **232 套** | **音频升级**：54 P3 Chumbe Nature Reserve、67 P4 The Evolution and Cultivation of Vegetables、68 P1 Bicycle Rental Form、83 P1 Weekend travel break in Velleya、100 P1 Fruit-picking part-time job 五套音频换成 **192kbps 高清版**（原为 47–96kbps，题目与答案不变）。高清音频以补丁 `xiahua-listening-audio-upgrade-232.zip`（v1.4，约 44MB）提供，解压合并即完成升级。 |
 | 2026-12-09 | **232 套** | 新增 10 套真题：**148 P1 Sunshine Activity Holidays**（P1/高频）、**149 P4 Chain Stores in the UK**（P4/高频）、**150 P1 Australian Overseas Relocation Agency**（P1/高频）、**151 P3 University Open Day**（P3/次高频）、**152 P1 Bakewell Travel**（P1/次高频）、**153 P4 Laughter**（P4/高频）、**154 P2 Island View Estate**（P2/次高频）、**155 P4 Maori Arts and Design**（P4/高频）、**156 P2 Bike Purchase**（P2/高频）、**157 P4 History of Paint**（P4/高频）。**222 → 232 套**（P1 45 / P2 58 / P3 54 / P4 75），原有题目一套未删。增量补丁同步发布为 v1.3。 |
 | 2026-11-17 | 222 套 | 新增 3 套真题：**145 P1 Request for Commercial Lease**（P1/非高频）、**146 P3 Career Mentoring Programme**（P3/次高频）、**147 P3 Survey on Music Students**（P3/高频）。题库 **219 → 222 套**，原有题目一套未删。安装包同步更新为 v1.2。 |
 | 2026-10-30 | 219 套 | 题库去重，同一题不再出现在多个频率档；三系统题量统一为 219 套。 |
